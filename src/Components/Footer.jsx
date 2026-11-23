@@ -40,18 +40,18 @@ unforgettable storytelling..</p>
         <Nav.Link href="/Booking">Current Offers</Nav.Link>
         <Nav.Link href="/Booking">Doulby CInema</Nav.Link>
         <Nav.Link href="/Booking">Dine-in Theatre</Nav.Link>
-        <Nav.Link href="/Booking">Arcade&Fun</Nav.Link>
-        <Nav.Link href="/Booking">Group Bookings</Nav.Link>
+        <Nav.Link href="/Booking">My Account</Nav.Link>
+        <Nav.Link href="/Booking">Bookings</Nav.Link>
         </Nav>
         
         </Col>
-        <Col><h5>MEMBERS</h5>
+        <Col><h5>SUPPORT</h5>
         <Nav>
-        <Nav.Link href="/Booking">Join Club Luma</Nav.Link>
-        <Nav.Link href="/Booking">Loyalty Rewards </Nav.Link>
-        <Nav.Link href="/Booking">Luma App</Nav.Link>
+        <Nav.Link href="/Booking">Help Center</Nav.Link>
+        <Nav.Link href="/Booking">FAQs</Nav.Link>
+        <Nav.Link href="/Booking">Booking Assistance</Nav.Link>
         <Nav.Link href="/Booking">Ticket Support</Nav.Link>
-        <Nav.Link href="/Booking">Accessability</Nav.Link>
+        <Nav.Link href="/Booking">Cancellation Policy</Nav.Link>
         <Nav.Link href="/Booking">Lost&Found</Nav.Link>
       
 
@@ -66,6 +66,18 @@ unforgettable storytelling..</p>
         <Nav.Link href="/Booking">Partnerships</Nav.Link>
         <Nav.Link href="/Booking">Community</Nav.Link>
         <Nav.Link href="/Booking">Contact Us</Nav.Link>
+    
+        </Nav>
+        
+        </Col>
+         <Col><h5>FOLLOW</h5>
+        <Nav>
+        <Nav.Link href="https://www.facebook.com" target='_blank'>Facebook</Nav.Link>
+        <Nav.Link href="/Booking">Instagram</Nav.Link>
+        <Nav.Link href="/Booking">Press&Media</Nav.Link>
+        <Nav.Link href="/Booking">X (twitter)</Nav.Link>
+        <Nav.Link href="/Booking">Youtube</Nav.Link>
+        
     
         </Nav>
         

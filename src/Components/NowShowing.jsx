@@ -86,7 +86,7 @@ const NowShowing = () => {
              title:"Ramayana",
              rating :"18+",
             duration:'2h 00min',
-            poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOfKopX35dj_bYL4ZhlbCYS6v91sU20_VUoG5-JM678w&s=10' ,
+            poster: 'unnamed.jpg' ,
             },
             {
                 id : 12,
