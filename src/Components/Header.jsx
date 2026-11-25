@@ -28,11 +28,11 @@ function Header() {
             
             <Nav.Link href="/cinemas">Cinemas</Nav.Link>
             <Nav.Link href="/showtimes">Showtimes</Nav.Link>
-            <Nav.Link href="/About">About Us</Nav.Link>
+            <Nav.Link href="/aboutus">About Us</Nav.Link>
              
-            <Nav.Link href="/Booking">Booking</Nav.Link>
-            <Nav.Link href="/Services">Services</Nav.Link>
-             <Nav.Link href="/Contact">Contact</Nav.Link>
+            <Nav.Link href="/bookings">Bookings</Nav.Link>
+            <Nav.Link href="/services">Services</Nav.Link>
+             <Nav.Link href="/contactus">Contact Us</Nav.Link>
            <button style={{ backgroundColor: 'grey',
              color: 'white', 
              border: 'none',

@@ -7,8 +7,8 @@ import { Button, Nav } from 'react-bootstrap';
 import Form from 'react-bootstrap/Form';
 const Footer = () => {
   return (
-    <footer className='bg-black text-white' >
-    <Container fluid>
+<footer className='bg-black text-white' style={{ padding: '3rem 4rem' }}>
+  <Container fluid>
       <Row>
         <Col>
         <img src={'Luma bg 2.png'} alt="" />
@@ -24,35 +24,35 @@ unforgettable storytelling..</p>
         <Col><h5>MOVIES</h5>
         <Nav>
         <Nav.Link href="/">All Movies</Nav.Link> 
-        <Nav.Link href="/Booking">Now Showing </Nav.Link>
-        <Nav.Link href="/Booking">Coming Soon</Nav.Link>
-        <Nav.Link href="/Booking">Advance Tickets</Nav.Link>
-        <Nav.Link href="/Booking">Film Festival</Nav.Link>
-        <Nav.Link href="/Booking">Special Events</Nav.Link>
-        <Nav.Link href="/Booking">Gift Cards</Nav.Link>
+        <Nav.Link href="/nowshowing">Now Showing </Nav.Link>
+        <Nav.Link href="/comingsoon">Coming Soon</Nav.Link>
+        <Nav.Link href="/advancetickets">Advance Tickets</Nav.Link>
+        <Nav.Link href="/filmfestival">Film Festival</Nav.Link>
+        <Nav.Link href="/specialevents">Special Events</Nav.Link>
+        <Nav.Link href="/giftcards">Gift Cards</Nav.Link>
         </Nav>
         
         </Col>
        <Col><h5>EXPERIENCES</h5>
         <Nav>
-        <Nav.Link href="/Booking">Luxury Lounges</Nav.Link>
-        <Nav.Link href="/Booking">IMAX@Experience</Nav.Link>
-        <Nav.Link href="/Booking">Current Offers</Nav.Link>
-        <Nav.Link href="/Booking">Doulby CInema</Nav.Link>
-        <Nav.Link href="/Booking">Dine-in Theatre</Nav.Link>
-        <Nav.Link href="/Booking">My Account</Nav.Link>
-        <Nav.Link href="/Booking">Bookings</Nav.Link>
+        <Nav.Link href="/luxurylounges">Luxury Lounges</Nav.Link>
+        <Nav.Link href="/imaxexperience">IMAX@Experience</Nav.Link>
+        <Nav.Link href="/currentoffers">Current Offers</Nav.Link>
+        <Nav.Link href="/doulbycinemas">Doulby CInema</Nav.Link>
+        <Nav.Link href="/dineintheater">Dine-in Theatre</Nav.Link>
+        <Nav.Link href="/myaccount">My Account</Nav.Link>
+        <Nav.Link href="/bookings">Bookings</Nav.Link>
         </Nav>
         
         </Col>
         <Col><h5>SUPPORT</h5>
         <Nav>
-        <Nav.Link href="/Booking">Help Center</Nav.Link>
-        <Nav.Link href="/Booking">FAQs</Nav.Link>
-        <Nav.Link href="/Booking">Booking Assistance</Nav.Link>
-        <Nav.Link href="/Booking">Ticket Support</Nav.Link>
-        <Nav.Link href="/Booking">Cancellation Policy</Nav.Link>
-        <Nav.Link href="/Booking">Lost&Found</Nav.Link>
+        <Nav.Link href="/helpcenter">Help Center</Nav.Link>
+        <Nav.Link href="/faqs">FAQs</Nav.Link>
+        <Nav.Link href="/bookingassistance">Booking Assistance</Nav.Link>
+        <Nav.Link href="/ticketsupport">Ticket Support</Nav.Link>
+        <Nav.Link href="/cancellationpolicy">Cancellation Policy</Nav.Link>
+        <Nav.Link href="/lostfound">Lost&Found</Nav.Link>
       
 
       </Nav>
@@ -60,12 +60,12 @@ unforgettable storytelling..</p>
         </Col>
         <Col><h5>ABOUT US</h5>
         <Nav>
-        <Nav.Link href="/Booking">Our Story</Nav.Link>
-        <Nav.Link href="/Booking">Careers</Nav.Link>
-        <Nav.Link href="/Booking">Press&Media</Nav.Link>
-        <Nav.Link href="/Booking">Partnerships</Nav.Link>
-        <Nav.Link href="/Booking">Community</Nav.Link>
-        <Nav.Link href="/Booking">Contact Us</Nav.Link>
+        <Nav.Link href="/ourstory">Our Story</Nav.Link>
+        <Nav.Link href="/careers">Careers</Nav.Link>
+        <Nav.Link href="/pressmedia">Press&Media</Nav.Link>
+        <Nav.Link href="/partnerships">Partnerships</Nav.Link>
+        <Nav.Link href="/community">Community</Nav.Link>
+        <Nav.Link href="/contactus">Contact Us</Nav.Link>
     
         </Nav>
         

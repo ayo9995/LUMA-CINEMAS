@@ -100,25 +100,23 @@ const NowShowing = () => {
 
   return (
     <div>
-    <section className='now-showing bg-dark text-white py-5 px-0'>
-         <Container fluid>
+    <section className='now-showing bg-black text-white py-5 px-0'>
+         <Container fluid className='px-4 px-lg-5'>
 
 
-            <div>
-                <p>Experience the Magic</p>
-                <h1>Now Showing</h1>
-            </div>
+            <div className='mb-4'>
+  <p>Experience the Magic</p>
+  <h1>Now Showing</h1>
+</div>
 
-      <Row>
-        {movies.map((movie) => (
-            <Col lg={2} key={movie.id}>
-
-
-            
-        <MovieCard movie={movie} />
-            </Col>
-        ))}
-      </Row>
+     
+   <Row className="g-4">
+  {movies.map((movie) => (
+    <Col lg={2} md={4} sm={6} key={movie.id}>
+      <MovieCard movie={movie} />
+    </Col>
+  ))}
+</Row>
 
          </Container>
     </section>

@@ -59,15 +59,13 @@ const ComingSoon = () => {
 
   return (
     <div>
-    <section className='now-showing  text-white py-5 px-0'>
-         <Container fluid>
+   <section className='coming-soon  text-white py-5 px-0'>
+         <Container fluid className='px-4 px-lg-5'>
 
-
-            <div>
-               
-                <h1>Coming Soon</h1>
-            </div>
-
+         <div className='mb-4'>
+  <p>Experience the Magic</p>
+  <h1>Coming Soon</h1>
+</div>
       <Row>
         {movies.map((movie) => (
             <Col lg={2} key={movie.id}>
