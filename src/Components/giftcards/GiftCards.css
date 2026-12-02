@@ -1,0 +1,130 @@
+.gc-page {
+  background: #0b0b0b;
+  color: #f2ead3;
+}
+
+.gc-gold {
+  color: #d4af37;
+}
+
+.gc-muted {
+  color: #bdb08a;
+}
+
+.gc-section {
+  padding: 56px 0;
+  border-bottom: 1px solid #3a3320;
+}
+
+.gc-eyebrow {
+  color: #d4af37;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.gc-title {
+  font-weight: 500;
+}
+
+.gc-btn-gold.btn {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #0b0b0b;
+  font-weight: 500;
+}
+
+.gc-btn-gold.btn:hover {
+  background: #e6c458;
+  border-color: #e6c458;
+  color: #0b0b0b;
+}
+
+.gc-btn-outline.btn {
+  background: transparent;
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+.gc-btn-outline.btn:hover {
+  background: #d4af37;
+  color: #0b0b0b;
+}
+
+.gc-card.card {
+  background: #141108;
+  border: 1px solid #3a3320;
+  color: #f2ead3;
+  height: 100%;
+}
+
+.gc-card.gc-card-active.card {
+  border-color: #d4af37;
+}
+
+.gc-preview {
+  height: 110px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  letter-spacing: 4px;
+  font-size: 1.2rem;
+}
+
+.gc-preview-solid {
+  background: #d4af37;
+  color: #0b0b0b;
+}
+
+.gc-preview-dashed {
+  border-style: dashed;
+}
+
+.gc-amount.btn {
+  background: transparent;
+  border: 1px solid #3a3320;
+  color: #bdb08a;
+  border-radius: 20px;
+  padding: 4px 18px;
+}
+
+.gc-amount.btn:hover,
+.gc-amount.gc-amount-active.btn {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+.gc-icon {
+  font-size: 2rem;
+  color: #d4af37;
+}
+
+.gc-occasion {
+  border: 1px solid #3a3320;
+  border-radius: 8px;
+  padding: 18px 12px;
+  text-align: center;
+}
+
+.gc-faq .accordion-item {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #3a3320;
+}
+
+.gc-faq .accordion-button {
+  background: transparent;
+  color: #d4af37;
+  box-shadow: none;
+}
+
+.gc-faq .accordion-button::after {
+  filter: invert(76%) sepia(45%) saturate(600%) hue-rotate(5deg);
+}
+
+.gc-faq .accordion-body {
+  color: #bdb08a;
+}

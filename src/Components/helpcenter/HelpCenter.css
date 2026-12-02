@@ -1,0 +1,31 @@
+.hc-page { background: #0c0a07; color: #f3ead8; }
+.hc-title, .hc-heading, .hc-card-title { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; }
+.hc-title { font-size: 3.5rem; }
+.hc-heading { font-size: 2.4rem; }
+.hc-card-title { font-size: 1.6rem; }
+.hc-muted { color: #b9ad95; }
+.hc-gold { color: #d4af37; }
+.hc-hero { text-align: center; padding: 84px 0 72px; background: radial-gradient(ellipse at top, #2a2010 0%, #0c0a07 70%); }
+.hc-section { padding: 64px 0; }
+.hc-alt { background: #120f09; border-top: 1px solid #3a2f17; border-bottom: 1px solid #3a2f17; }
+.hc-cta { text-align: center; padding: 72px 0; }
+.hc-search { max-width: 640px; }
+.hc-search .form-control { background: #17130d; border: 1px solid #d4af37; color: #f3ead8; }
+.hc-search .form-control::placeholder { color: #8f836c; }
+.hc-search .form-control:focus { background: #17130d; color: #f3ead8; box-shadow: 0 0 0 .2rem rgba(212, 175, 55, .3); }
+.hc-btn { background: #d4af37; border-color: #d4af37; color: #0c0a07; font-weight: 700; }
+.hc-btn:hover { background: #e6c458; border-color: #e6c458; color: #0c0a07; }
+.hc-btn-outline { border: 1px solid #d4af37; color: #d4af37; background: transparent; }
+.hc-btn-outline:hover { background: #d4af37; color: #0c0a07; }
+.hc-chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 22px; }
+.hc-chip { border: 1px solid #4a3c1c; padding: 8px 16px; border-radius: 99px; color: #cfc3aa; text-decoration: none; font-size: .9rem; }
+.hc-chip:hover { border-color: #d4af37; color: #d4af37; }
+.hc-card { background: #17130d; border: 1px solid #3a2f17; color: #f3ead8; text-decoration: none; }
+a.hc-card:hover { border-color: #d4af37; color: #f3ead8; }
+.hc-icon { font-size: 1.9rem; color: #d4af37; }
+.hc-accordion { max-width: 860px; }
+.hc-accordion .accordion-item { background: transparent; border: 0; border-bottom: 1px solid #3a2f17; }
+.hc-accordion .accordion-button { background: transparent; color: #f3ead8; font-weight: 600; box-shadow: none; padding: 20px 0; }
+.hc-accordion .accordion-button:not(.collapsed) { color: #d4af37; }
+.hc-accordion .accordion-button::after { filter: invert(75%) sepia(60%) saturate(500%) hue-rotate(5deg); }
+.hc-accordion .accordion-body { color: #b9ad95; padding: 0 0 20px; }

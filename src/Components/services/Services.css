@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+.sv-page {
+  background: #000;
+  color: #f2eee3;
+  font-family: "Inter", sans-serif;
+}
+
+.sv-muted { color: #c9c3b3; }
+.sv-gold { color: #d4af37; }
+.sv-narrow { max-width: 1100px; }
+
+.sv-heading {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+/* Hero */
+.sv-hero { padding: 96px 0 72px; }
+.sv-hero-title {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  font-size: clamp(2.5rem, 6vw, 4.75rem);
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+.sv-lead { font-size: 1.2rem; max-width: 640px; }
+
+.sv-page .btn-gold {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #000;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 0;
+}
+.sv-page .btn-gold:hover { background: #f0d060; border-color: #f0d060; color: #000; }
+
+.sv-page .btn-outline-gold {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 14px 28px;
+  border-radius: 0;
+}
+.sv-page .btn-outline-gold:hover { background: #d4af37; color: #000; }
+
+/* Sections */
+.sv-section { padding: 24px 0 80px; }
+
+.sv-card {
+  background: transparent;
+  color: #f2eee3;
+  border: 1px solid #3a3320;
+  border-top: 3px solid #d4af37;
+  border-radius: 0;
+}
+.sv-card .card-body { padding: 28px; }
+
+/* Steps */
+.sv-steps { background: #14110a; padding: 80px 0; }
+
+/* FAQ */
+.sv-faq { max-width: 900px; }
+.sv-faq-item { border-top: 1px solid #3a3320; padding: 20px 0; }
+.sv-faq-item:last-child { border-bottom: 1px solid #3a3320; }
+
+/* CTA */
+.sv-cta {
+  background: #d4af37;
+  color: #000;
+  padding: 72px 0;
+  text-align: center;
+}
+.sv-cta-title { font-weight: 700; }
+.sv-cta-btn.btn { background: #000; color: #d4af37; border-color: #000; border-radius: 0; padding: 14px 32px; font-weight: 600; }

@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --luma-black: #0a0a0a;
+  --luma-gold: #c9a961;
+  --luma-gold-hover: #dfc07a;
+}
+
+.luma-page {
+  background-color: var(--luma-black) !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Brand Logo */
+.luma-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.luma-logo-main {
+  font-family: 'Cinzel', serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--luma-gold);
+  letter-spacing: 3px;
+}
+
+.luma-logo-sub {
+  font-size: 0.65rem;
+  letter-spacing: 4px;
+  color: var(--luma-gold);
+  margin-top: 3px;
+}
+
+/* Buttons */
+.btn-luma-gold {
+  background-color: var(--luma-gold);
+  border: none;
+  color: #111111;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-luma-gold:hover {
+  background-color: var(--luma-gold-hover);
+  color: #000000;
+  transform: translateY(-1px);
+}
+
+.btn-luma-pill {
+  background: linear-gradient(135deg, #c9a961 0%, #dfc07a 100%);
+  border: none;
+  color: #111111;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-luma-pill:hover {
+  background: var(--luma-gold-hover);
+  color: #000000;
+  transform: scale(1.03);
+}
+
+/* Headings */
+.luma-heading {
+  font-family: 'Cinzel', serif;
+  color: var(--luma-gold);
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+/* 1. Angled Diagonal Hero */
+.diagonal-hero-wrapper {
+  filter: drop-shadow(0 0 1px var(--luma-gold));
+}
+
+.diagonal-hero-box {
+  position: relative;
+  height: 360px;
+  overflow: hidden;
+  border-top: 1px solid rgba(201, 169, 97, 0.5);
+  border-bottom: 1px solid rgba(201, 169, 97, 0.5);
+  clip-path: polygon(12% 0%, 100% 0%, 88% 100%, 0% 100%);
+}
+
+.diagonal-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.45);
+}
+
+.diagonal-hero-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+/* 2. Circular Gold-Trimmed Badges */
+.circle-badge-wrapper {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 2px solid var(--luma-gold);
+  padding: 5px;
+  background-color: #111111;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.circle-badge-wrapper:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(201, 169, 97, 0.25);
+}
+
+.circle-badge-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.badge-label {
+  color: #f5f5f5;
+  font-weight: 400;
+  letter-spacing: 1px;
+  font-size: 1rem;
+}
+
+/* 3. Asymmetric Pill-Shaped VIP Perks Banner */
+.vip-pill-card {
+  border: 1.5px solid var(--luma-gold);
+  border-radius: 120px 24px 120px 24px;
+  background-color: #121212;
+}
+
+.vip-pill-img {
+  min-height: 280px;
+  max-height: 340px;
+  object-fit: cover;
+}
+
+.vip-pill-content {
+  border-left: 1px solid rgba(201, 169, 97, 0.4);
+}
+
+.vip-perks-list li {
+  font-size: 1.1rem;
+  color: #e6e6e6;
+  font-weight: 300;
+}
+
+.gold-bullet {
+  color: var(--luma-gold);
+  font-weight: bold;
+}
+
+/* 4. Gold-Outlined CTA Strip */
+.cta-strip-box {
+  border: 1.5px solid var(--luma-gold);
+  border-radius: 18px;
+  background-color: #111111;
+}
+
+/* Footer Social Icons */
+.social-icon {
+  color: var(--luma-gold);
+  font-size: 1.2rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: var(--luma-gold-hover);
+  transform: translateY(-2px);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+  .diagonal-hero-box {
+    clip-path: none;
+    border-radius: 16px;
+    height: 280px;
+  }
+
+  .vip-pill-card {
+    border-radius: 24px;
+  }
+
+  .vip-pill-content {
+    border-left: none;
+    border-top: 1px solid rgba(201, 169, 97, 0.4);
+  }
+}

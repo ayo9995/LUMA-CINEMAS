@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --luma-black: #0a0a0a;
+  --luma-gold: #c9a961;
+  --luma-gold-hover: #dfc07a;
+}
+
+.luma-page {
+  background-color: var(--luma-black) !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Brand Logo */
+.luma-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.luma-logo-main {
+  font-family: 'Cinzel', serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--luma-gold);
+  letter-spacing: 3px;
+}
+
+.luma-logo-sub {
+  font-size: 0.65rem;
+  letter-spacing: 4px;
+  color: var(--luma-gold);
+  margin-top: 3px;
+}
+
+/* Headings & Text */
+.luma-heading {
+  font-family: 'Cinzel', serif;
+  color: var(--luma-gold);
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.text-light-muted {
+  color: #d6d6d6;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.btn-luma-gold {
+  background: linear-gradient(135deg, #c9a961 0%, #dfc07a 100%);
+  border: none;
+  color: #111111;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-luma-gold:hover {
+  background: var(--luma-gold-hover);
+  color: #000000;
+  transform: translateY(-1px);
+}
+
+.btn-luma-pill {
+  background: linear-gradient(135deg, #c9a961 0%, #dfc07a 100%);
+  border: none;
+  color: #111111;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-luma-pill:hover {
+  background: var(--luma-gold-hover);
+  color: #000000;
+  transform: scale(1.03);
+}
+
+/* 1. Full-Width Curved-Bottom Hero */
+.curved-hero-box {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+  border-top: 1px solid rgba(201, 169, 97, 0.45);
+  border-bottom: 2px solid var(--luma-gold);
+  border-bottom-left-radius: 50% 45px;
+  border-bottom-right-radius: 50% 45px;
+}
+
+.curved-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.45);
+}
+
+.curved-hero-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+/* 2. Three-Column Menu Showcase Cards */
+.menu-showcase-card {
+  background-color: #111111 !important;
+  border: 1.5px solid var(--luma-gold) !important;
+  border-radius: 18px !important;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.menu-showcase-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(201, 169, 97, 0.2);
+}
+
+.menu-card-img {
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu-showcase-card:hover .menu-card-img {
+  transform: scale(1.05);
+}
+
+/* 3. Seamless At-Seat Service Split Card */
+.at-seat-card {
+  border: 1.5px solid var(--luma-gold);
+  border-radius: 18px;
+  background-color: #111111;
+}
+
+.at-seat-img {
+  min-height: 270px;
+  max-height: 330px;
+  object-fit: cover;
+}
+
+.at-seat-content {
+  border-left: 1px solid rgba(201, 169, 97, 0.35);
+}
+
+/* Footer Social Icons */
+.social-icon {
+  color: var(--luma-gold);
+  font-size: 1.2rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: var(--luma-gold-hover);
+  transform: translateY(-2px);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+  .curved-hero-box {
+    height: 300px;
+    border-bottom-left-radius: 50% 25px;
+    border-bottom-right-radius: 50% 25px;
+  }
+
+  .at-seat-content {
+    border-left: none;
+    border-top: 1px solid rgba(201, 169, 97, 0.35);
+  }
+}

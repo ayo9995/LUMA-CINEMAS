@@ -1,0 +1,253 @@
+
+.booking-assistance {
+  background: #050505;
+  color: white;
+}
+
+.booking-hero {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.45)),
+    url('/images/booking-hero.jpg') center/cover no-repeat;
+  padding: 90px 0;
+}
+
+.gold-text {
+  color: #d6a832;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.booking-hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.booking-hero h1 span {
+  color: #d6a832;
+  display: block;
+}
+
+.hero-description {
+  color: #ddd;
+  max-width: 480px;
+  line-height: 1.8;
+  margin: 20px 0 28px;
+}
+
+.gold-btn {
+  background: #d6a832 !important;
+  border: 1px solid #d6a832 !important;
+  color: #080808 !important;
+  font-weight: 600 !important;
+  padding: 12px 22px !important;
+  margin-right: 10px;
+}
+
+.gold-btn:hover {
+  background: #f0c65a !important;
+  border-color: #f0c65a !important;
+}
+
+.outline-btn {
+  background: transparent !important;
+  border: 1px solid #d6a832 !important;
+  color: #d6a832 !important;
+  padding: 12px 22px !important;
+}
+
+.outline-btn:hover {
+  background: #d6a832 !important;
+  color: black !important;
+}
+
+.section-space {
+  padding: 80px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2,
+.booking-faq h2,
+.contact-support h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.section-heading p:not(.gold-text) {
+  color: #aaa;
+}
+
+.step-card,
+.support-card {
+  background: #111 !important;
+  border: 1px solid #302719 !important;
+  color: white !important;
+  overflow: hidden;
+  transition: transform .3s ease, border-color .3s ease;
+}
+
+.step-card:hover,
+.support-card:hover {
+  transform: translateY(-7px);
+  border-color: #d6a832 !important;
+}
+
+.step-image {
+  position: relative;
+  height: 220px;
+}
+
+.step-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.step-number {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #d6a832;
+  color: black;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.step-card h4 {
+  color: #d6a832;
+  font-size: 1.15rem;
+}
+
+.step-card p,
+.support-card p {
+  color: #bbb;
+  line-height: 1.7;
+}
+
+.support-card {
+  text-align: center;
+  padding: 15px 8px;
+}
+
+.support-icon {
+  color: #d6a832;
+  font-size: 2.8rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.support-card h5 {
+  color: #d6a832;
+  font-weight: 600;
+}
+
+.faq-image {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.faq-intro {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.booking-faq .accordion-item {
+  background: #111;
+  border: 1px solid #302719;
+  margin-bottom: 10px;
+}
+
+.booking-faq .accordion-button {
+  background: #111;
+  color: white;
+  font-weight: 500;
+}
+
+.booking-faq .accordion-button:not(.collapsed) {
+  color: #d6a832;
+  box-shadow: none;
+}
+
+.booking-faq .accordion-button::after {
+  filter: invert(75%) sepia(60%) saturate(600%);
+}
+
+.booking-faq .accordion-body {
+  color: #bbb;
+  line-height: 1.7;
+}
+
+.contact-support {
+  background: linear-gradient(120deg, #17130b, #080808);
+  border-top: 1px solid #57421a;
+  border-bottom: 1px solid #57421a;
+}
+
+.contact-support p {
+  color: #bbb;
+  line-height: 1.8;
+}
+
+.support-contact-details {
+  background: #111;
+  border: 1px solid #57421a;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.support-contact-details p {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.support-contact-details i {
+  color: #d6a832;
+  font-size: 1.4rem;
+}
+
+.support-contact-details a {
+  color: white;
+  text-decoration: none;
+}
+
+.support-contact-details a:hover {
+  color: #d6a832;
+}
+
+@media (max-width: 768px) {
+  .booking-hero {
+    min-height: 420px;
+    padding: 70px 0;
+  }
+
+  .booking-hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .section-space {
+    padding: 55px 0;
+  }
+
+  .faq-image {
+    height: 280px;
+  }
+
+  .outline-btn {
+    margin-top: 12px;
+  }
+}

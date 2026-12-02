@@ -50,7 +50,6 @@ unforgettable storytelling..</p>
         <Nav.Link href="/helpcenter">Help Center</Nav.Link>
         <Nav.Link href="/faqs">FAQs</Nav.Link>
         <Nav.Link href="/bookingassistance">Booking Assistance</Nav.Link>
-        <Nav.Link href="/ticketsupport">Ticket Support</Nav.Link>
         <Nav.Link href="/cancellationpolicy">Cancellation Policy</Nav.Link>
         <Nav.Link href="/lostfound">Lost&Found</Nav.Link>
       
@@ -58,25 +57,14 @@ unforgettable storytelling..</p>
       </Nav>
         
         </Col>
-        <Col><h5>ABOUT US</h5>
-        <Nav>
-        <Nav.Link href="/ourstory">Our Story</Nav.Link>
-        <Nav.Link href="/careers">Careers</Nav.Link>
-        <Nav.Link href="/pressmedia">Press&Media</Nav.Link>
-        <Nav.Link href="/partnerships">Partnerships</Nav.Link>
-        <Nav.Link href="/community">Community</Nav.Link>
-        <Nav.Link href="/contactus">Contact Us</Nav.Link>
-    
-        </Nav>
         
-        </Col>
          <Col><h5>FOLLOW</h5>
         <Nav>
         <Nav.Link href="https://www.facebook.com" target='_blank'>Facebook</Nav.Link>
-        <Nav.Link href="/Booking">Instagram</Nav.Link>
-        <Nav.Link href="/Booking">Press&Media</Nav.Link>
-        <Nav.Link href="/Booking">X (twitter)</Nav.Link>
-        <Nav.Link href="/Booking">Youtube</Nav.Link>
+        <Nav.Link href="https://www.instagram.com/accounts/login" target='_blank'>Instagram</Nav.Link>
+  
+        <Nav.Link href="https://x.com/?lang=en" target='_blank'>X (twitter)</Nav.Link>
+        <Nav.Link href="https://www.youtube.com" target='_blank'>Youtube</Nav.Link>
         
     
         </Nav>
@@ -105,7 +93,30 @@ unforgettable storytelling..</p>
   
       </Row>
       <Row className='border-top border-secondary mt-3 py-4'>
-        <Col>&copy; {new Date().getFullYear()}  Luma-Cinemas. All  Rights Reserved.</Col>
+        <Col>
+        <Container fluid>
+            <p className="small text-secondary mb-4">
+                    &copy; {new Date().getFullYear()} LUMA Cinemas. All Rights Reserved.
+                  </p>
+                  <div className="d-flex justify-content-center gap-3 mb-3">
+                    <a href="#instagram" className="social-icon" aria-label="Instagram">
+                      <i className="bi bi-instagram"></i>
+                    </a>
+                    <a href="#facebook" className="social-icon" aria-label="Facebook">
+                      <i className="bi bi-facebook"></i>
+                    </a>
+                    <a href="#twitter" className="social-icon" aria-label="Twitter">
+                      <i className="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="#youtube" className="social-icon" aria-label="YouTube">
+                      <i className="bi bi-youtube"></i>
+                    </a>
+                  </div>
+                
+                </Container>
+        
+        
+        </Col>
       </Row>
     </Container>
 

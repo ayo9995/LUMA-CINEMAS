@@ -1,0 +1,28 @@
+.offers-page { background: #0b0b0b; color: #f2ede0; }
+.offers-page .gold { color: #d4af37; }
+.offers-page .muted { color: #c9c2ad; }
+
+.btn-gold { background: #d4af37; border: 1px solid #d4af37; color: #0b0b0b; font-weight: 500; }
+.btn-gold:hover { background: #e2c25a; border-color: #e2c25a; color: #0b0b0b; }
+.btn-outline-gold { background: transparent; border: 1px solid #d4af37; color: #d4af37; }
+.btn-outline-gold:hover { background: #d4af37; color: #0b0b0b; }
+
+.offers-section { padding: 48px 0; border-bottom: 1px solid #3a3220; }
+
+.offers-hero { padding: 72px 0 56px; text-align: center; border-bottom: 1px solid #3a3220; }
+.offers-hero h1 { font-weight: 500; font-size: 2.4rem; }
+.offers-hero p { max-width: 480px; margin: 0 auto 24px; }
+
+.offer-filter { border: 1px solid #3a3220; color: #c9c2ad; background: transparent; border-radius: 20px; padding: 5px 16px; font-size: 0.85rem; margin: 0 4px; }
+.offer-filter.active { background: #d4af37; border-color: #d4af37; color: #0b0b0b; font-weight: 500; }
+
+.offer-card { background: #141210; border: 1px solid #3a3220; color: #f2ede0; height: 100%; transition: border-color 0.2s; }
+.offer-card:hover { border-color: #d4af37; }
+.offer-card .offer-icon { font-size: 1.6rem; color: #d4af37; }
+.offer-card .offer-tag { font-size: 0.7rem; letter-spacing: 1px; color: #d4af37; text-transform: uppercase; }
+
+.promo-banner { border: 1px solid #d4af37; border-radius: 8px; padding: 28px; }
+
+.step-circle { width: 36px; height: 36px; line-height: 34px; border: 1px solid #d4af37; border-radius: 50%; color: #d4af37; display: inline-block; }
+
+.offers-terms { padding: 20px 0; font-size: 0.8rem; color: #8c8570; }

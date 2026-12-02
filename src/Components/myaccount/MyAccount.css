@@ -1,0 +1,38 @@
+.ac-page { background: #000; color: #f2ead8; min-height: 100vh; }
+.ac-title, .ac-h2, .ac-h3 { font-family: "Cormorant Garamond", serif; font-weight: 600; color: #f2ead8; margin: 0; }
+.ac-title { font-size: 3rem; }
+.ac-h2 { font-size: 1.9rem; }
+.ac-h3 { font-size: 1.4rem; }
+.ac-muted { color: #a89f88; font-size: 0.9rem; }
+.ac-page a { color: #d4af5a; text-decoration: none; }
+.ac-page a:hover { color: #f0d28a; }
+
+.ac-side { gap: 4px; }
+.ac-side-link { color: #cfc6b0 !important; padding: 13px 16px; border-radius: 8px; min-height: 44px; }
+.ac-side-link:hover { background: #110e07; }
+.ac-side-link.active { background: #17130a; color: #d4af5a !important; font-weight: 600; }
+
+.ac-card { background: #0d0b06; border: 1px solid #2a2415; border-radius: 14px; color: #f2ead8; }
+.ac-card .card-body { padding: 28px; }
+.ac-quick { display: flex; flex-direction: column; gap: 6px; padding: 20px; min-height: 44px; height: 100%;
+  background: #0d0b06; border: 1px solid #2a2415; border-radius: 12px; color: #f2ead8 !important; }
+.ac-quick:hover { border-color: #d4af5a; }
+
+.ac-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; border-top: 1px solid #2a2415; }
+.ac-card h2 + .ac-row, .ac-card .d-flex + .ac-row { border-top: 0; }
+
+.ac-progress { height: 8px; background: #2a2415; border-radius: 4px; }
+.ac-progress .progress-bar { background: #d4af5a; }
+
+.ac-date { width: 72px; text-align: center; border: 1px solid #d4af5a; border-radius: 10px; padding: 8px 0; }
+.ac-date b { display: block; font: 600 1.75rem "Cormorant Garamond", serif; color: #d4af5a; line-height: 1; }
+
+.ac-poster { aspect-ratio: 2 / 3; display: flex; align-items: flex-end; padding: 14px; background: #17130a;
+  border: 1px solid #2a2415; border-radius: 10px; font: 600 1.1rem "Cormorant Garamond", serif; }
+
+.btn-outline-gold { border: 1px solid #d4af5a; color: #d4af5a; background: transparent; min-height: 44px; display: inline-flex; align-items: center; }
+.btn-outline-gold:hover { background: #17130a; color: #f0d28a; border-color: #f0d28a; }
+
+.ac-switch .form-check-input { width: 44px; height: 24px; background-color: #2a2415; border-color: #2a2415; cursor: pointer; }
+.ac-switch .form-check-input:checked { background-color: #d4af5a; border-color: #d4af5a; }
+.ac-switch .form-check-input:focus { box-shadow: 0 0 0 0.2rem rgba(212, 175, 90, 0.35); }

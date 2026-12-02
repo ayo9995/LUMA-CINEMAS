@@ -1,0 +1,176 @@
+.lf-page {
+  background: #000;
+  color: #ede6d6;
+}
+
+.lf-section {
+  padding: 72px 0;
+}
+
+.lf-hero {
+  padding: 88px 0 80px;
+  background: #080808;
+  border-bottom: 1px solid #2c2616;
+}
+
+.lf-alt {
+  background: #080808;
+  border-top: 1px solid #2c2616;
+  border-bottom: 1px solid #2c2616;
+}
+
+.lf-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.lf-h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.lf-muted {
+  color: #b5ad9c;
+  line-height: 1.6;
+}
+
+.lf-page label {
+  color: #ede6d6;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.lf-card {
+  background: #111;
+  border: 1px solid #2c2616;
+  border-radius: 6px;
+  color: #ede6d6;
+  overflow: hidden;
+}
+
+.lf-card .card-title {
+  color: #fff;
+}
+
+.lf-step {
+  font-size: 2.5rem;
+  line-height: 1;
+  color: #d4af37;
+}
+
+.lf-photo {
+  height: 150px;
+  background: #1a1608;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7a6c3c;
+  font-size: 0.8rem;
+}
+
+.lf-input,
+.lf-input:focus {
+  background: #0b0b0b;
+  border: 1px solid #4a4128;
+  color: #fff;
+  min-height: 46px;
+}
+
+.lf-input:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+.btn-gold {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #000;
+  font-weight: 600;
+  min-height: 46px;
+  padding: 0 28px;
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+  background: #f0cf6e;
+  border-color: #f0cf6e;
+  color: #000;
+}
+
+.btn-outline-gold {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+}
+
+.btn-outline-gold:hover,
+.btn-outline-gold:focus {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #000;
+}
+
+.lf-tag {
+  background: transparent;
+  border: 1px solid #4a4128;
+  color: #d4af37;
+  font-weight: 400;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.lf-tag.active,
+.lf-tag:hover {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #000;
+}
+
+.lf-alert {
+  background: #1a1608;
+  border: 1px solid #4a4128;
+  color: #ede6d6;
+}
+
+.lf-accordion .accordion-item {
+  background: #111;
+  border: 1px solid #2c2616;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.lf-accordion .accordion-button {
+  background: #111;
+  color: #fff;
+  box-shadow: none;
+}
+
+.lf-accordion .accordion-button:not(.collapsed) {
+  color: #d4af37;
+}
+
+.lf-accordion .accordion-button::after {
+  filter: invert(1);
+}
+
+.lf-accordion .accordion-body {
+  color: #b5ad9c;
+}
+
+.lf-cta {
+  background: #d4af37;
+  color: #000;
+  padding: 56px 0;
+}
+
+.lf-cta-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #000;
+}

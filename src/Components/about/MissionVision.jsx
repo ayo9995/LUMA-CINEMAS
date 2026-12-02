@@ -3,7 +3,8 @@ import { Col, Container, Row } from 'react-bootstrap'
 
 const MissionVision = () => {
   return (
-    <Container className='bg-white text-black' fluid>
+    <Container className='bg-white text-black'style={{backgroundImage:
+              'linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("/sam6.png")',}} fluid>
       <Row className='p-5 align-items-stretch g-4'>
 
         <Col md={6}>

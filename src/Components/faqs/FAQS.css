@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap');
+
+.faq-page {
+  background:#000;
+  color:#E8E2D0;
+}
+
+.faq-hero {
+  background:#0A0A0A;
+  border-bottom:1px solid #2a2410;
+  padding:72px 0 48px;
+  text-align:center;
+}
+
+.faq-title {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-weight:600;
+  color:#fff;
+  font-size:clamp(2.5rem,6vw,4.25rem);
+  line-height:1.05;
+}
+
+.faq-muted {
+  color:#BDB6A0;
+}
+
+.faq-search {
+  max-width:560px;
+  height:52px;
+  margin:0 auto;
+  background:#000;
+  border:1px solid #D4AF37;
+  color:#fff;
+  border-radius:0;
+}
+
+.faq-search:focus {
+  background:#000;
+  color:#fff;
+  border-color:#F1D77A;
+  box-shadow:0 0 0 .2rem rgba(212,175,55,.25);
+}
+
+.faq-search::placeholder {
+  color:#8d8670;
+}
+
+.faq-chip {
+  min-height:44px;
+  padding:0 20px;
+  border:1px solid #5a4a1a;
+  border-radius:999px;
+  background:transparent;
+  color:#E8E2D0;
+  font-weight:500;
+}
+
+.faq-chip:hover {
+  border-color:#D4AF37;
+  color:#fff;
+}
+
+.faq-chip.active {
+  background:#D4AF37;
+  border-color:#D4AF37;
+  color:#000;
+}
+
+.faq-group-title {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-weight:600;
+  font-size:2rem;
+  color:#D4AF37;
+  margin-bottom:.75rem;
+}
+
+.faq-page .accordion {
+  --bs-accordion-bg:transparent;
+  --bs-accordion-border-color:#2a2410;
+  --bs-accordion-btn-focus-box-shadow:0 0 0 .2rem rgba(212,175,55,.25);
+}
+
+.faq-page .accordion-item {
+  background:transparent;
+  border:0;
+  border-bottom:1px solid #2a2410;
+  border-radius:0;
+}
+
+.faq-page .accordion-button {
+  background:transparent;
+  color:#fff;
+  font-weight:500;
+  font-size:1.05rem;
+  padding:18px 0;
+  box-shadow:none;
+}
+
+.faq-page .accordion-button:not(.collapsed) {
+  background:transparent;
+  color:#fff;
+}
+
+.faq-page .accordion-button::after {
+  filter:invert(76%) sepia(50%) saturate(600%) hue-rotate(5deg);
+}
+
+.faq-page .accordion-body {
+  padding:0 0 20px;
+  color:#BDB6A0;
+  max-width:70ch;
+}
+
+.faq-help {
+  border:1px solid #5a4a1a;
+  padding:28px;
+}
+
+.faq-help h3 {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-weight:600;
+  color:#fff;
+}
+
+.faq-help a {
+  color:#D4AF37;
+}
+
+.faq-help a:hover {
+  color:#F1D77A;
+}
+
+.btn-gold {
+  background:#D4AF37;
+  border-color:#D4AF37;
+  color:#000;
+  font-weight:600;
+  border-radius:0;
+  min-height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.btn-gold:hover {
+  background:#F1D77A;
+  border-color:#F1D77A;
+  color:#000;
+}
+
+@media (min-width: 992px) {
+  .faq-side { position: sticky; top: 24px; }
+}

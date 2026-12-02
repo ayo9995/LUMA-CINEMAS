@@ -1,7 +1,7 @@
 import React from 'react'
 import PageBanner from '../Components/PageBanner'
 
-const DineinTheatre = () => {
+const DineinTheater = () => {
   return (
      <div>
 
@@ -16,4 +16,4 @@ const DineinTheatre = () => {
   )
 }
 
-export default DineinTheatre
+export default DineinTheater

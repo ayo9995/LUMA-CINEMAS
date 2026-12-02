@@ -1,0 +1,32 @@
+:root {
+  --luma-gold: #d4af37;
+  --luma-black: #0d0d0d;
+  --luma-card: #141210;
+  --luma-line: #3a3223;
+  --luma-text: #f2ede0;
+  --luma-muted: #a9a28d;
+}
+
+.se-page { background: var(--luma-black); color: var(--luma-text); }
+.se-section { padding: 56px 0; border-bottom: 1px solid var(--luma-line); }
+.se-label { color: var(--luma-gold); font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase; }
+.se-title { font-weight: 500; }
+.se-muted { color: var(--luma-muted); }
+
+.se-hero { background: var(--luma-card); text-align: center; }
+.se-hero h1 { font-size: 2.5rem; }
+
+.se-card { background: var(--luma-card); border: 1px solid var(--luma-line); color: var(--luma-text); height: 100%; }
+.se-card.se-featured { border: 2px solid var(--luma-gold); }
+.se-icon { font-size: 2rem; color: var(--luma-gold); }
+
+.se-date { min-width: 64px; text-align: center; border-right: 1px solid var(--luma-line); padding-right: 16px; }
+.se-date .day { color: var(--luma-gold); font-size: 1.6rem; font-weight: 500; line-height: 1; }
+
+.btn-gold { background: var(--luma-gold); border-color: var(--luma-gold); color: var(--luma-black); font-weight: 500; }
+.btn-gold:hover { background: #e6c14a; border-color: #e6c14a; color: var(--luma-black); }
+.btn-outline-gold { border-color: var(--luma-gold); color: var(--luma-gold); }
+.btn-outline-gold:hover { background: var(--luma-gold); color: var(--luma-black); }
+
+.se-cta { background: var(--luma-gold); color: var(--luma-black); text-align: center; padding: 56px 0; }
+.se-cta .btn-dark { background: var(--luma-black); color: var(--luma-gold); border-color: var(--luma-black); }

@@ -19,9 +19,11 @@ const AboutUs = () => {
         />
           <WhoWeAre />
             <OurStory />
-          <OurCommittmentToYou />
-          <WhatMakesUsDifferent />
+         
             <MissionVision />
+             <OurCommittmentToYou />
+          <WhatMakesUsDifferent />
+          
 
         </div>
   

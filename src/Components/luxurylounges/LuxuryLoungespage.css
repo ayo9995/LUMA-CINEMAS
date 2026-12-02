@@ -1,0 +1,99 @@
+/* Import Google Fonts for the luxury serif + clean sans-serif pairing */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --luma-black: #0a0a0a;
+  --luma-gold: #c9a961;
+  --luma-gold-hover: #dfc07a;
+  --luma-text-muted: #d1d1d1;
+}
+
+.luma-page {
+  background-color: var(--luma-black) !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Brand Logo */
+.luma-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.luma-logo-main {
+  font-family: 'Cinzel', serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--luma-gold);
+  letter-spacing: 3px;
+}
+
+.luma-logo-sub {
+  font-size: 0.65rem;
+  letter-spacing: 4px;
+  color: var(--luma-gold);
+  margin-top: 3px;
+}
+
+/* Gold CTA Button */
+.btn-luma-gold {
+  background-color: var(--luma-gold);
+  border: none;
+  color: #111111;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-luma-gold:hover,
+.btn-luma-gold:focus {
+  background-color: var(--luma-gold-hover);
+  color: #000000;
+  transform: translateY(-1px);
+}
+
+/* Gold Serif Headings */
+.luma-heading {
+  font-family: 'Cinzel', serif;
+  color: var(--luma-gold);
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.text-light-muted {
+  color: var(--luma-text-muted);
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* Image Containers & Smooth Hover Transitions */
+.hero-img {
+  max-height: 500px;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+.feature-img {
+  height: 420px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.luma-feature-card:hover .feature-img {
+  transform: scale(1.03);
+}
+
+/* Footer Social Icons */
+.social-icon {
+  color: var(--luma-gold);
+  font-size: 1.2rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: var(--luma-gold-hover);
+  transform: translateY(-2px);
+}

@@ -5,7 +5,7 @@ const PageBanner = ({ title , subtitle , backgroundImage}) => {
   return (
     <div>
         
-    <section className='page-banner' style={{backgroundImage: `linear-gradient( to left , #d4af3775 , #000000e1 ), url(${backgroundImage})`}}>
+    <section className='page-banner' style={{backgroundImage: `linear-gradient( to right , #d4af377c , #000000e1 ), url(${backgroundImage})`}}>
 
 <Container>
     <div>
