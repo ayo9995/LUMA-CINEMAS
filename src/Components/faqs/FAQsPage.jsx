@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Container, Row, Col, Accordion, Button, Form } from "react-bootstrap";
-import './FAQs.css';
+import './FAQS.css';
 import PageBanner from "../PageBanner";
 
 const categories = [
